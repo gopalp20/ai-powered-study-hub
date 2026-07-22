@@ -1,0 +1,5 @@
+backend/node_modules/
+backend/.env
+frontend/sh/node_modules/
+frontend/sh/dist/
+frontend/sh/.env
