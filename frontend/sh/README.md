@@ -1,16 +1,38 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# AI-Powered Study Hub - Frontend
 
-Currently, two official plugins are available:
+Welcome to the frontend repository for the **AI-Powered Study Hub**, an intelligent, interactive web application designed to elevate the modern learning experience using cutting-edge artificial intelligence.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **AI-Driven Learning Assistant:** Seamlessly interact with smart modules designed to help summarize notes, generate practice problems, and explain complex academic topics.
+- **Modern & Responsive UI:** Built with a clean, intuitive layout to ensure a smooth user experience across desktop and mobile devices.
+- **Interactive Dashboards:** Real-time components for managing study materials, viewing AI feedback, and tracking academic progress.
+- **Optimized Performance:** Fast-loading views styled for minimal distraction and maximum study productivity.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- **Framework/Library:** *(e.g., React.js / Next.js / Vite - update as applicable)*
+- **Styling:** Tailwind CSS / CSS Modules
+- **State Management:** React Context / Redux / Zustand
+- **HTTP Client:** Axios / Fetch API
+
+---
+
+## Project Structure
+
+frontend/sh/
+├── public/          # Static assets and icons
+├── src/
+│   ├── assets/      # Images, fonts, and global styles
+│   ├── components/  # Reusable UI components (Buttons, Cards, Modals, etc.)
+│   ├── pages/       # Main view components (Dashboard, Study Rooms, AI Chat)
+│   ├── services/    # API integration and backend communication
+│   ├── App.jsx      # Main application router and wrapper
+│   └── main.jsx     # Entry point
+├── package.json     # Dependencies and scripts
+└── tailwind.config.js # Styling configurations
